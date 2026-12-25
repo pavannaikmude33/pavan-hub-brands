@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pavan Hub Brands — Fashion for Men, Women & Kids</title>
+<meta name="description" content="Pavan Hub Brands — shop men's, women's and kids' clothing online. T-shirts, shirts, dresses, jeans, kurtis, sarees & more at up to 70% off. COD available, easy 7-day returns.">
+<meta name="keywords" content="Pavan Hub Brands, clothing online, mens fashion, womens fashion, kids clothing, t-shirts, dresses, jeans, kurti, saree, online shopping India">
+<meta name="author" content="Pavan Hub Brands">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#2874f0">
+<!-- Open Graph / social sharing -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pavan Hub Brands">
+<meta property="og:title" content="Pavan Hub Brands — Fashion for Men, Women & Kids">
+<meta property="og:description" content="Up to 70% off on clothing for men, women & kids. COD available, free delivery above ₹999, easy returns.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&q=80&auto=format&fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pavan Hub Brands — Fashion for Men, Women & Kids">
+<meta name="twitter:description" content="Up to 70% off on clothing for men, women & kids. COD available, easy returns.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&q=80&auto=format&fit=crop">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"OnlineStore","name":"Pavan Hub Brands","description":"Clothing e-commerce store for men, women and kids.","currenciesAccepted":"INR","paymentAccepted":"Cash on Delivery, UPI, Credit Card","priceRange":"₹₹"}
+</script>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛍️</text></svg>">
+</head>
+<body>
+<a class="skip-link" href="#shopSection">Skip to products</a>
+
+<!-- ===== Header ===== -->
+<header class="header">
+  <div class="header-inner">
+    <a class="logo" href="#" onclick="showView('home');return false;">Pavan Hub <span>Brands</span></a>
+    <div class="search-box">
+      <input id="searchInput" type="search" placeholder="Search for shirts, dresses, jeans, brands…" aria-label="Search products" autocomplete="off" oninput="onSearch(this.value)">
+      <button aria-label="Search" onclick="showView('shop')">🔍</button>
+    </div>
+    <nav class="header-actions" aria-label="Account, wishlist, cart and admin">
+      <button class="icon-btn" onclick="showView('orders')" title="My Orders">📦<span class="icon-label">Orders</span></button>
+      <button class="icon-btn" onclick="showWishlist()" title="Wishlist">❤️<span class="icon-label">Wishlist</span><span class="badge" id="wishlistCount">0</span></button>
+      <button class="icon-btn" onclick="openCart()" title="Cart">🛒<span class="icon-label">Cart</span><span class="badge" id="cartCount">0</span></button>
+      <button class="icon-btn" onclick="showView('admin')" title="Admin">⚙️<span class="icon-label">Admin</span></button>
+    </nav>
+  </div>
+  <nav class="cat-nav" aria-label="Shop by category">
+    <button data-cat="All" class="cat-link active" onclick="setCategory('All')">All</button>
+    <button data-cat="Men" class="cat-link" onclick="setCategory('Men')">Men</button>
+    <button data-cat="Women" class="cat-link" onclick="setCategory('Women')">Women</button>
+    <button data-cat="Kids" class="cat-link" onclick="setCategory('Kids')">Kids</button>
+    <button data-cat="Sale" class="cat-link sale" onclick="setCategory('Sale')">🔥 Sale</button>
+  </nav>
+</header>
+
+<main id="main">
+  <!-- ===== HOME / SHOP ===== -->
+  <section id="view-home">
+    <div class="hero">
+      <div class="hero-text">
+        <p class="hero-tag">END OF SEASON SALE</p>
+        <h1>Up to 70% off on top fashion brands</h1>
+        <p>Fresh styles for men, women &amp; kids. Free delivery on orders above ₹999.</p>
+        <button class="btn btn-light" onclick="setCategory('Sale')">Shop the Sale →</button>
+      </div>
+      <img class="hero-img" fetchpriority="high" decoding="async" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=900&q=80&auto=format&fit=crop" alt="Clothing store" onerror="imgFallback(this)">
+    </div>
+
+    <div class="tiles">
+      <button class="tile" onclick="setCategory('Men')"><img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&q=80&auto=format&fit=crop" alt="Men" onerror="imgFallback(this)"><span>Men</span></button>
+      <button class="tile" onclick="setCategory('Women')"><img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&q=80&auto=format&fit=crop" alt="Women" onerror="imgFallback(this)"><span>Women</span></button>
+      <button class="tile" onclick="setCategory('Kids')"><img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400&q=80&auto=format&fit=crop" alt="Kids" onerror="imgFallback(this)"><span>Kids</span></button>
+      <button class="tile" onclick="setCategory('Sale')"><img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=400&q=80&auto=format&fit=crop" alt="Sale" onerror="imgFallback(this)"><span>Sale</span></button>
+    </div>
+
+    <div class="trust-row" aria-label="Why shop with Pavan Hub Brands">
+      <div>🚚<strong>Free Delivery</strong><span>On orders above ₹999</span></div>
+      <div>↩️<strong>7-Day Returns</strong><span>Easy, no-questions returns</span></div>
+      <div>💵<strong>COD Available</strong><span>Pay at your doorstep</span></div>
+      <div>🔒<strong>Secure Payments</strong><span>UPI, cards & net-banking</span></div>
+      <div>✅<strong>Quality Checked</strong><span>Every piece inspected</span></div>
+    </div>
+
+    <div class="shop-layout" id="shopSection">
+      <aside class="filters">
+        <h3>Filters</h3>
+        <label>Category
+          <select id="filterCategory" onchange="setCategory(this.value)">
+            <option>All</option><option>Men</option><option>Women</option><option>Kids</option><option>Sale</option>
+          </select>
+        </label>
+        <label>Size
+          <select id="filterSize" onchange="renderProducts()">
+            <option value="">All sizes</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
+          </select>
+        </label>
+        <label>Max price: <strong id="priceLabel">₹5,000</strong>
+          <input id="filterPrice" type="range" min="299" max="5000" step="100" value="5000" oninput="document.getElementById('priceLabel').textContent=fmt(this.value);renderProducts()">
+        </label>
+        <label>Sort by
+          <select id="sortBy" onchange="renderProducts()">
+            <option value="popular">Popularity</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="rating">Rating</option>
+            <option value="discount">Discount</option>
+          </select>
+        </label>
+        <button class="btn btn-outline" onclick="clearFilters()">Clear filters</button>
+      </aside>
+      <div class="grid-wrap">
+        <h2 id="gridTitle">Trending Now</h2>
+        <p class="muted" id="gridCount"></p>
+        <div class="product-grid" id="productGrid"></div>
+        <p class="empty hidden" id="noProducts">No products match your filters. Try clearing them.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ORDERS ===== -->
+  <section id="view-orders" class="hidden page">
+    <h2>📦 My Orders</h2>
+    <div id="ordersList"></div>
+    <p class="empty hidden" id="noOrders">You have not placed any orders yet. <a href="#" onclick="showView('home');return false;">Start shopping →</a></p>
+  </section>
+
+  <!-- ===== CHECKOUT ===== -->
+  <section id="view-checkout" class="hidden page">
+    <h2>Checkout</h2>
+    <div class="checkout-layout">
+      <form id="checkoutForm" onsubmit="placeOrder(event)">
+        <h3>Delivery details</h3>
+        <label>Full name *<input required id="coName" placeholder="e.g. Pavan Kumar" autocomplete="name"></label>
+        <label>Phone (10-digit) *<input required id="coPhone" inputmode="numeric" pattern="[6-9][0-9]{9}" title="10-digit mobile number" maxlength="10" placeholder="9876543210" autocomplete="tel"></label>
+        <label>Address *<textarea required id="coAddress" rows="3" placeholder="House no, street, city, state"></textarea></label>
+        <label>Pincode *<input required id="coPincode" inputmode="numeric" pattern="[1-9][0-9]{5}" title="6-digit pincode" maxlength="6" placeholder="500001"></label>
+
+        <h3>Payment method <span class="demo-tag">DEMO MODE</span></h3>
+        <p class="muted small">This is a demo checkout. No real payment is processed and no real card details are collected. Connect Razorpay to go live (see README).</p>
+        <label class="pay-option"><input type="radio" name="pay" value="COD" checked onchange="onPayChange()"> 💵 Cash on Delivery (COD)</label>
+        <label class="pay-option"><input type="radio" name="pay" value="UPI" onchange="onPayChange()"> 📱 UPI (demo)</label>
+        <div id="upiField" class="hidden"><label>Demo UPI ID<input id="coUpi" placeholder="yourname@okbank (demo only)"></label></div>
+        <label class="pay-option"><input type="radio" name="pay" value="Card" onchange="onPayChange()"> 💳 Card (demo)</label>
+        <div id="cardField" class="hidden"><p class="muted small">🔒 In production, Razorpay's secure checkout opens here. Do not enter real card numbers in this demo.</p></div>
+
+        <button class="btn btn-primary btn-big" type="submit">Place Order</button>
+      </form>
+      <aside class="summary-card">
+        <h3>Order summary</h3>
+        <div id="checkoutSummary"></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===== ORDER SUCCESS ===== -->
+  <section id="view-success" class="hidden page center">
+    <div class="success-icon">✅</div>
+    <h2>Order placed successfully!</h2>
+    <p id="successText"></p>
+    <button class="btn btn-primary" onclick="showView('orders')">View My Orders</button>
+    <button class="btn btn-outline" onclick="showView('home')">Continue Shopping</button>
+  </section>
+
+  <!-- ===== ADMIN ===== -->
+  <section id="view-admin" class="hidden page">
+    <div id="adminLogin">
+      <h2>🔐 Admin Login</h2>
+      <form class="admin-login" onsubmit="adminLogin(event)">
+        <label>Username<input id="adminUser" placeholder="admin" autocomplete="username"></label>
+        <label>Password<input id="adminPass" type="password" placeholder="••••••••" autocomplete="current-password"></label>
+        <p class="muted small">Demo credentials — username: <strong>admin</strong> · password: <strong>admin123</strong></p>
+        <p class="error hidden" id="loginError">Wrong username or password.</p>
+        <button class="btn btn-primary btn-big" type="submit">Login</button>
+      </form>
+    </div>
+
+    <div id="adminPanel" class="hidden">
+      <div class="admin-head">
+        <h2>⚙️ Admin Dashboard</h2>
+        <div>
+          <button class="btn btn-outline" onclick="resetDemo()">↺ Reset demo data</button>
+          <button class="btn btn-outline" onclick="adminLogout()">Logout</button>
+        </div>
+      </div>
+      <div class="stats" id="adminStats"></div>
+      <div id="lowStockAlert"></div>
+
+      <h3>📦 Orders</h3>
+      <div class="table-wrap"><table id="adminOrders"></table></div>
+
+      <h3>👕 Products &amp; Stock</h3>
+      <div class="table-wrap"><table id="adminProducts"></table></div>
+
+      <h3 id="productFormTitle">➕ Add product</h3>
+      <form id="productForm" class="product-form" onsubmit="saveProduct(event)">
+        <input type="hidden" id="pfId">
+        <label>Name *<input required id="pfName" placeholder="Cotton Casual Shirt"></label>
+        <label>Brand *<input required id="pfBrand" placeholder="Pavan Hub Basics"></label>
+        <label>Category
+          <select id="pfCategory"><option>Men</option><option>Women</option><option>Kids</option></select>
+        </label>
+        <label>Price ₹ *<input required id="pfPrice" type="number" min="1" placeholder="999"></label>
+        <label>MRP ₹ *<input required id="pfMrp" type="number" min="1" placeholder="1999"></label>
+        <label>Stock *<input required id="pfStock" type="number" min="0" placeholder="25"></label>
+        <label>Rating (0–5)<input id="pfRating" type="number" min="0" max="5" step="0.1" placeholder="4.3"></label>
+        <label>Sizes (comma separated)<input id="pfSizes" placeholder="S,M,L,XL"></label>
+        <label>Colors (comma separated)<input id="pfColors" placeholder="Blue,White,Black"></label>
+        <label>Image URL<input id="pfImage" placeholder="https://images.unsplash.com/…"></label>
+        <label class="wide">Description<textarea id="pfDesc" rows="2" placeholder="Fabric, fit, occasion…"></textarea></label>
+        <div class="wide">
+          <button class="btn btn-primary" type="submit">Save product</button>
+          <button class="btn btn-outline" type="button" onclick="clearProductForm()">Cancel edit</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <p class="footer-logo">Pavan Hub <span>Brands</span></p>
+      <p>Quality clothing for men, women &amp; kids — honest prices, delivered across India.</p>
+      <p class="pay-badges" aria-label="Accepted payments"><span>UPI</span><span>Visa</span><span>Mastercard</span><span>RuPay</span><span>COD</span></p>
+    </div>
+    <nav aria-label="Shop">
+      <h4>Shop</h4>
+      <a href="#" onclick="setCategory('Men');return false;">Men</a>
+      <a href="#" onclick="setCategory('Women');return false;">Women</a>
+      <a href="#" onclick="setCategory('Kids');return false;">Kids</a>
+      <a href="#" onclick="setCategory('Sale');return false;">Sale</a>
+    </nav>
+    <nav aria-label="Help">
+      <h4>Help</h4>
+      <a href="#" onclick="showPolicy('shipping');return false;">Shipping &amp; Delivery</a>
+      <a href="#" onclick="showPolicy('returns');return false;">Returns &amp; Refunds</a>
+      <a href="#" onclick="showPolicy('size');return false;">Size Guide</a>
+      <a href="#" onclick="showView('orders');return false;">Track My Order</a>
+    </nav>
+    <nav aria-label="Policies and contact">
+      <h4>Company</h4>
+      <a href="#" onclick="showPolicy('privacy');return false;">Privacy Policy</a>
+      <a href="#" onclick="showPolicy('terms');return false;">Terms of Use</a>
+      <a href="mailto:support@pavanhubbrands.in">support@pavanhubbrands.in</a>
+      <span>Mon–Sat, 10am–7pm IST</span>
+    </nav>
+  </div>
+  <p class="footer-bottom">© <span id="year"></span> Pavan Hub Brands. All rights reserved. Prices include GST where applicable. Demo store — payments are simulated until Razorpay is connected.</p>
+</footer>
+
+<!-- ===== Cart drawer ===== -->
+<div class="overlay hidden" id="overlay" onclick="closeAll()"></div>
+<aside class="drawer hidden" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Shopping cart">
+  <div class="drawer-head"><h3>🛒 Your Cart</h3><button class="close" aria-label="Close cart" onclick="closeAll()">✕</button></div>
+  <div id="cartItems"></div>
+  <div id="cartSummary"></div>
+</aside>
+
+<!-- ===== Product modal ===== -->
+<div class="modal hidden" id="productModal" role="dialog" aria-modal="true" aria-label="Product details">
+  <div class="modal-card">
+    <button class="close modal-close" aria-label="Close product details" onclick="closeAll()">✕</button>
+    <div id="productDetail"></div>
+  </div>
+</div>
+
+<div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
